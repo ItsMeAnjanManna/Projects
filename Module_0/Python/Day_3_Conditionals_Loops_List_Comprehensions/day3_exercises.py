@@ -6,10 +6,10 @@ num = int(input('Enter a number: '))
 
 if num == 0:
     print("Your number is zero.")
-elif num % 2 == 0:
-    print("Your number is even.")
+elif num>0:
+    print("Your number is positive.")
 else:
-    print("Your number is odd.")
+    print("Your number is negative.")
 
 # 2: Print all numbers from 1 to 20, one per line, using a for loop and range().
 
@@ -55,6 +55,21 @@ for key, value in scores.items():
     else:
         print(f"{key},{value},F")
 
+# or (with one print statement)
+
+scores = {"Asha": 92, "Ravi": 76, "Meera": 58, "Karan": 85}
+
+for name, score in scores.items():
+    if score >= 90:
+        grade = "A"
+    elif score >= 80:
+        grade = "B"
+    elif score >= 70:
+        grade = "C"
+    else:
+        grade = "F"
+    print(f"{name}: {score} (Grade {grade})")
+
 
 # 6: List comprehensions: given nums = [3, 8, 12, 5, 20, 1], write one comprehension each to get:
 # the squares of all numbers
@@ -63,10 +78,9 @@ for key, value in scores.items():
 
 nums = [3, 8, 12, 5, 20, 1]
 
-print([n **2 for n in nums])
+print([n ** 2 for n in nums])
 print([n for n in nums if n > 5])
-print([n for n in nums if n>9 and n%2==0])
-
+print([n * 2 for n in nums if n % 2 == 0])
 
 # Challenging
 
@@ -91,6 +105,23 @@ while guess_value != 7:
     guess_value = int(input('Guess the number: '))
 
 print(f"You took {count} attempts to guess the number.")
+
+# or (a better version below)
+
+secret_number = 7
+attempts = 0
+
+while True:
+    guess = int(input('Guess the number: '))
+    attempts += 1
+
+    if guess > secret_number:
+        print("Too high!")
+    elif guess < secret_number:
+        print("Too low!")
+    else:
+        print(f"Correct! You took {attempts} attempts.")
+        break
 
 
 # 8: Vowel counter: ask for a sentence and count how many vowels it has (a, e, i, o, u, upper or lower case). Print the count. Hint: lowercase the sentence, loop over each character, and use in "aeiou".
