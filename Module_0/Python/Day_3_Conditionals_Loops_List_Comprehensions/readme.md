@@ -4,8 +4,6 @@
 
 Create `day3.py` and type out each example.
 
-*(Your Day 2 confidence-check answers are still welcome. Send them whenever you like and I'll check them alongside today's work.)*
-
 ---
 
 ## Part 1: Conditionals (`if` / `elif` / `else`)
