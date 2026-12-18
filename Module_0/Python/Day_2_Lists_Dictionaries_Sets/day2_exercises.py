@@ -70,6 +70,8 @@ for key, value in scores.items():
     print(f"{key} got {value} marks.")
 
 
+# Challenging
+
 # 7: Nested data: given the data below, print the name of the second user, then the wind speed, then the number of total skills across all users (use len() on each skills list and add them).
 # data = {
 #     "users": [
