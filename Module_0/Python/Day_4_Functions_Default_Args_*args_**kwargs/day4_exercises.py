@@ -77,13 +77,25 @@ print(average(0))
 
 
 def clean_text(text, uppercase=False):
-    if uppercase == False:
+    if uppercase:
         return " ".join(text.split()).title()
     else:
         return " ".join(text.split()).upper()
 
 print(clean_text("  hello    agentic   world ",False))
 print(clean_text("  hello    agentic   world ",True))
+
+# or,
+
+def clean_text(text, uppercase=False):
+    cleaned = " ".join(text.split())
+    if uppercase:
+        return cleaned.upper()
+    return cleaned.title()
+
+print(clean_text("  hello    agentic   world ",False))
+print(clean_text("  hello    agentic   world ",True))
+
 
 # 8: **kwargs: write build_user(name, **extra) that returns a dictionary with "name" plus all the extra keyword arguments. 
 # For example, build_user("Asha", age=25, city="Pune") returns {'name': 'Asha', 'age': 25, 'city': 'Pune'}. 
